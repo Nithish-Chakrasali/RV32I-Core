@@ -1,0 +1,25 @@
+# Vivado generated files
+.Xil/
+*.jou
+*.log
+*.str
+*.pb
+*.backup.*
+*.wdb
+*.vcd
+
+# Vivado cache and generated output
+*.cache/
+*.runs/
+*.sim/
+*.gen/
+*.ip_user_files/sim_scripts/
+
+# Simulation temporary files
+xsim.dir/
+webtalk*.jou
+webtalk*.log
+
+# Windows files
+Thumbs.db
+Desktop.ini
