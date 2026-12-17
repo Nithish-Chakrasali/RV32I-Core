@@ -10,6 +10,7 @@ module tb_rv32i;
     parameter INIT_FILE          = "program.hex";
     parameter EXPECTED_REG_FILE  = "expected.hex";
     parameter EXPECTED_MEM_FILE  = "C:/RV32I_CORE/RV32I_CORE.ip_user_files/mem_init_files/expected_dmem.hex";
+    
 
     parameter integer MAX_CYCLES      = 1000;
     parameter integer MEM_START_WORD  = 0;
